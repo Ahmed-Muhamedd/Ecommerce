@@ -1,0 +1,16 @@
+# ─── Angular (Client) ───────────────────────────────
+node_modules/
+dist/
+.angular/
+
+# ─── .NET (Server) ──────────────────────────────────
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# ─── General ────────────────────────────────────────
+.env
+.DS_Store
+Thumbs.db
