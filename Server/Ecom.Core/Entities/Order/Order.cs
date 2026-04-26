@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace Ecom.Core.Entities.Order
 {
-    public class Order
+    public class Order: BaseEntity<int>
     {
-        public string PaymentIntentId { set; get; } = null!;
+        //public string PaymentIntentId { set; get; } = null!;
 
         public string BuyeEmail { set; get; } = null!;
         public int BuyerID { set; get; }
